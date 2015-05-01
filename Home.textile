@@ -1,6 +1,19 @@
-```css
-h1{
-color:red;
+```java
+import visad.RealType;
+import visad.SI;
+
+/**
+ * Created by campitos on 5/1/15.
+ */
+public class EjemploCapitulo1Tipos {
+
+    public static void main(String args[]){
+
+        //Declaramos un tipo de dato
+        RealType height=RealType.getRealType("altura", SI.meter, null);
+
+
+    }
 }
 ```
 <h1>Introduccion</h1>
