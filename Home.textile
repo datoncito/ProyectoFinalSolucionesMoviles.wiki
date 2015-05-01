@@ -1,1 +1,1 @@
-<h1 style="color:red">Introduccion</h1>
+<h1 style="h1{color:red;}">Introduccion</h1>
